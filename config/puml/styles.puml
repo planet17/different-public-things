@@ -1,0 +1,21 @@
+@startuml
+ skinparam BackgroundColor #2b2d30
+ 
+ skinparam class {
+   BackgroundColor #6b6c6e
+   ArrowColor Yellow
+   BorderColor Black
+   BackgroundColor<<Aggregate>> Orange
+   BackgroundColor<<Repository>> LightBlue
+   BackgroundColor<<Entity>> Wheat
+   BackgroundColor<<Legacy>> Pink
+   BackgroundColor<<Rethink>> Rose
+   ArrowFontColor Wheat
+ }
+ 
+ 
+ skinparam fontColor green
+ skinparam NoteBackgroundColor green
+ skinparam stereotypeCBackgroundColor YellowGreen
+ @enduml
+ 
